@@ -1,18 +1,19 @@
-# سياسة الخصوصية - مليار سهم
+# سياسة الخصوصية - فك السهم
 
-آخر تحديث: 30 نوفمبر 2026
+آخر تحديث: 2 ديسمبر 2026
 
 المطوّر: لمسة رقمية | Lamsah Capital
 
-لا تطلب لعبة "مليار سهم" إنشاء حساب. تقدمك وإعداداتك تُحفظ على جهازك فقط، ولا نرسلها إلى خوادمنا.
+لا تطلب لعبة "فك السهم" إنشاء حساب. تقدمك وإعداداتك تُحفظ على جهازك فقط، ولا نرسلها إلى خوادمنا.
 
 ## الإعلانات
-تعرض اللعبة إعلانات من شبكة Start.io. قد تجمع Start.io عنوان IP ومعرّف الإعلانات وخصائص الجهاز ومشغل الشبكة وبيانات الاتصال. وبعد موافقتك قد تجمع بيانات متقدمة (التطبيقات، الموقع، أجهزة البلوتوث المقترنة، حساسات الجهاز) لعرض إعلانات مخصصة، وقد تشاركها مع شركائها.
+لا تعرض اللعبة أي إعلانات حاليًا، ولا تتضمن أي حزمة إعلانية أو أداة تتبع. وإن أضفنا إعلانات مستقبلًا فسنحدّث هذه السياسة قبل ذلك ونذكر فيها الجهة الإعلانية والبيانات التي قد تجمعها.
 
-سياسة Start.io: https://www.start.io/policy/privacy-policy/
+## التحقق من التحديثات
+تتصل اللعبة بالإنترنت لتتحقق من وجود نسخة أحدث، بقراءة ملف صغير من مستودعنا على GitHub. لا نرسل أي بيانات شخصية أو معرّفات في هذا الطلب، لكن GitHub قد يسجّل عنوان IP كأي موقع تزوره، وفق سياسته: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
 
 ## خياراتك
-يمكنك رفض البيانات المتقدمة، أو حذف معرّف الإعلانات من إعدادات جوالك. وحذف التطبيق يحذف بيانات اللعبة من جهازك.
+حذف التطبيق يحذف بيانات اللعبة من جهازك.
 
 ## الأطفال
 اللعبة غير موجهة للأطفال دون 13 عامًا.
@@ -22,21 +23,22 @@ khaledalfallati0@gmail.com
 
 ---
 
-# Privacy Policy - Milyar Sahm
+# Privacy Policy - Untangle Arrows
 
-Last updated: November 30, 2026
+Last updated: December 2, 2026
 
 Developer: Lamsah Capital
 
 The game requires no account. Progress and settings are stored only on your device and are not sent to our servers.
 
 ## Ads
-The game shows ads from Start.io. Start.io may collect your IP address, advertising ID, device properties, carrier and network details. With your consent it may also collect advanced data (apps, location, Bluetooth paired devices, device sensors) for personalized ads, and may share it with its partners.
+The game currently shows no ads and contains no advertising SDK or tracking tools. If we add ads in the future, we will update this policy beforehand and name the ad provider and the data it may collect.
 
-Start.io policy: https://www.start.io/policy/privacy-policy/
+## Update check
+The game connects to the internet to check for a newer version by reading a small file from our GitHub repository. We send no personal data or identifiers in this request, but GitHub may log your IP address like any website you visit, according to its policy: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
 
 ## Your choices
-You can decline advanced data collection or delete your advertising ID in your phone settings. Uninstalling removes the game data from your device.
+Uninstalling removes the game data from your device.
 
 ## Children
 The game is not directed to children under 13.
