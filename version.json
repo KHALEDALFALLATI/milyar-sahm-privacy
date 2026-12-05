@@ -1,8 +1,20 @@
 {
-  "code": 4,
-  "name": "1.0.3",
+  "code": 5,
+  "name": "1.1",
   "force": false,
-  "msg_ar": "",
-  "msg_en": "",
-  "url": "https://github.com/KHALEDALFALLATI/milyar-sahm-privacy/releases/latest/download/milyar-sahm.apk"
+  "url": "https://github.com/KHALEDALFALLATI/milyar-sahm-privacy/releases/latest/download/milyar-sahm.apk",
+  "features_ar": [
+    "تحدي يومي جديد كل يوم",
+    "شرح تفاعلي للمبتدئين",
+    "5 قلوب للمراحل 101–250",
+    "مشاركة النتيجة مع أصدقائك",
+    "زر قناة تيليجرام وسياسة الخصوصية"
+  ],
+  "features_en": [
+    "A new daily challenge every day",
+    "Interactive tutorial for beginners",
+    "5 hearts for levels 101–250",
+    "Share your result with friends",
+    "Telegram channel and privacy policy buttons"
+  ]
 }
