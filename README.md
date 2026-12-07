@@ -2,7 +2,7 @@
 
 آخر تحديث: 7 ديسمبر 2026
 
-المطوّر: لمسة رقمية | Lamsah Capital
+المطوّر: فك السهم
 
 لا تطلب لعبة "فك السهم" إنشاء حساب. تقدمك وإعداداتك تُحفظ على جهازك فقط، ولا نرسلها إلى خوادمنا.
 
@@ -36,7 +36,7 @@ khaledalfallati0@gmail.com
 
 Last updated: December 7, 2026
 
-Developer: Lamsah Capital
+Developer: Untangle Arrows
 
 The game requires no account. Progress and settings are stored only on your device and are not sent to our servers.
 
