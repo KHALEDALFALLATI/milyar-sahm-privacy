@@ -1,12 +1,14 @@
 {
-  "code": 6,
-  "name": "1.1.1",
+  "code": 10,
+  "name": "1.1.2",
   "force": false,
   "url": "https://github.com/KHALEDALFALLATI/milyar-sahm-privacy/releases/latest/download/milyar-sahm.apk",
   "features_ar": [
-    "زر «أبلغ عن مشكلة» في الإعدادات لإرسال ملاحظاتك داخل اللعبة"
+    "تحسينات عامة وأداء أفضل",
+    "إضافة الإعلانات لدعم تطوير اللعبة"
   ],
   "features_en": [
-    "New \"Report a problem\" button in Settings to send feedback inside the game"
+    "General improvements and better performance",
+    "Ads added to support the game's development"
   ]
 }
