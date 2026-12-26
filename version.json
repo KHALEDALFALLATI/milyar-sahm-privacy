@@ -1,14 +1,16 @@
 {
-  "code": 10,
-  "name": "1.1.2",
+  "code": 12,
+  "name": "1.2.0",
   "force": false,
   "url": "https://github.com/KHALEDALFALLATI/milyar-sahm-privacy/releases/latest/download/milyar-sahm.apk",
   "features_ar": [
-    "تحسينات عامة وأداء أفضل",
-    "إضافة الإعلانات لدعم تطوير اللعبة"
+    "500 مرحلة جديدة ليصبح المجموع 750 مرحلة",
+    "تشكيلات مختلفة دون تكرار",
+    "أسهم أكبر ومسافات أوسع وضغط أسهل"
   ],
   "features_en": [
-    "General improvements and better performance",
-    "Ads added to support the game's development"
+    "500 new levels, 750 in total",
+    "New layouts with no repeats",
+    "Bigger arrows, wider spacing, easier tapping"
   ]
 }
